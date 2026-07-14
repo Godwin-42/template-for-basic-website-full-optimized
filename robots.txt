@@ -1,0 +1,18 @@
+# ==============================================================================
+# Robots.txt - Apex Design & Build Search Engine Crawling Instructions
+# ==============================================================================
+
+# 1. Allow all search engine crawlers to access the site
+User-agent: *
+Allow: /
+
+# 2. Prevent search engines from crawling utility/non-marketing folders
+Disallow: /thankyou
+Disallow: /thankyou.html
+Disallow: /404
+Disallow: /404.html
+Disallow: /assets/css/
+Disallow: /assets/js/
+
+# 3. Path pointing to the XML sitemap index
+Sitemap: https://example-apexdesign.com/sitemap.xml

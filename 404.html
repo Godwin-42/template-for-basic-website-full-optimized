@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO: Do not index broken links or error pages -->
+  <title>Page Not Found | Apex Design & Build</title>
+  <meta name="description" content="The page you are looking for does not exist or has been relocated. Return to Apex Design & Build.">
+  <meta name="robots" content="noindex, follow">
+
+  <!-- Preconnect CDNs for speed -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Bootstrap 5.3 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Custom Variables & Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .error-container {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-secondary);
+      padding: 40px 20px;
+    }
+    .error-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 60px 40px;
+      box-shadow: var(--shadow-premium);
+      max-width: 550px;
+      width: 100%;
+      text-align: center;
+    }
+    .error-code {
+      font-size: 80px;
+      font-weight: 800;
+      color: var(--primary-color);
+      line-height: 1;
+      letter-spacing: -0.04em;
+      margin-bottom: 20px;
+      font-family: var(--font-display);
+    }
+  </style>
+</head>
+<body>
+
+  <main class="error-container">
+    <div class="error-card reveal-item revealed">
+      <div class="error-code">404</div>
+      <h1 class="h3 font-display mb-3 text-dark">Page Not Found</h1>
+      <p class="text-muted mb-4 lead font-body fs-6">
+        The destination page has been moved, renamed, or is temporarily unavailable. Use the links below to find what you are looking for.
+      </p>
+      <div class="d-flex flex-wrap justify-content-center gap-3">
+        <a href="index.html" class="btn-custom btn-custom-primary" title="Go to Apex Home Section">
+          <i class="bi bi-house-door me-1"></i> Go Home
+        </a>
+        <a href="index.html#services" class="btn-custom btn-custom-secondary" title="View our construction services list">
+          Our Services
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous" defer></script>
+</body>
+</html>

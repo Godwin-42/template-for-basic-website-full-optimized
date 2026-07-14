@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Preconnect to CDNs for speed (90+ Lighthouse Performance) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- ==========================================================================
+       SEO METADATA (Crucial for page ranking & indexing)
+       Replace placeholders with target website details (e.g., dentist, gym, builder)
+       ========================================================================== -->
+  <title>Apex Design & Build | Premium Architectural Solutions</title>
+  <meta name="description" content="Apex Design & Build offers premium, sustainable, and design-driven architectural construction solutions. Request a free site consultation today.">
+  <meta name="keywords" content="architecture, design build, home construction, premium builder, home renovation">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://example-apexdesign.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example-apexdesign.com/">
+  <meta property="og:title" content="Apex Design & Build | Premium Architectural Solutions">
+  <meta property="og:description" content="Apex Design & Build offers premium, sustainable, and design-driven architectural construction solutions. Request a free site consultation today.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://example-apexdesign.com/">
+  <meta property="twitter:title" content="Apex Design & Build | Premium Architectural Solutions">
+  <meta property="twitter:description" content="Apex Design & Build offers premium, sustainable, and design-driven architectural construction solutions. Request a free site consultation today.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+
+  <!-- ==========================================================================
+       FONTS & STYLESHEETS
+       ========================================================================== -->
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Custom Variables & Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- ==========================================================================
+       SCHEMA.ORG STRUCTURED DATA (JSON-LD LocalBusiness Schema for Local SEO)
+       Configure this script for each of the 15+ business templates.
+       ========================================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Apex Design & Build",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+    "@id": "https://example-apexdesign.com/#localbusiness",
+    "url": "https://example-apexdesign.com/",
+    "telephone": "+15551234567",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Creative Plaza, Suite 400",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94107",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7749,
+      "longitude": -122.4194
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://facebook.com/apexdesign",
+      "https://instagram.com/apexdesign",
+      "https://linkedin.com/company/apexdesign"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. HEADER - NAVIGATION (Sticky, semantic & accessible)
+       ========================================================================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg header-nav" data-theme="light" id="headerNav" aria-label="Main Navigation">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#hero" title="Apex Design & Build Homepage">
+          <i class="bi bi-box-seam-fill text-primary me-2"></i>APEX
+        </a>
+        
+        <!-- Toggle button for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="#hero" title="Go to Home section">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about" title="Learn about our architectural firm">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services" title="View our design and building services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery" title="Browse our completed project designs">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#faq" title="Read Frequently Asked Questions">FAQ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials" title="Read client reviews and testimonials">Reviews</a>
+            </li>
+            <!-- CTA Button -->
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a href="#hero" class="btn-custom btn-custom-primary" title="Request a free custom project quote">
+                Get Free Quote <i class="bi bi-arrow-right"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         2. HERO SECTION - With Enquiry Form (Premium split layout)
+         ========================================================================== -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Text/Intro Column -->
+          <div class="col-lg-6 reveal-item">
+            <h1 class="hero-title">
+              Design-Driven Spaces <span class="text-primary">Built for the Future.</span>
+            </h1>
+            <p class="hero-subtitle">
+              We engineer luxury residential and commercial structures prioritizing architectural excellence, sustainability, and absolute lifestyle functionality.
+            </p>
+            <div class="hero-features">
+              <div class="hero-features-item">
+                <i class="bi bi-check2-circle text-primary fs-5"></i>
+                <span>Award-winning structural designers</span>
+              </div>
+              <div class="hero-features-item">
+                <i class="bi bi-check2-circle text-primary fs-5"></i>
+                <span>Sustainable materials & energy-efficient builds</span>
+              </div>
+              <div class="hero-features-item">
+                <i class="bi bi-check2-circle text-primary fs-5"></i>
+                <span>Fixed-cost contracts with timeline guarantees</span>
+              </div>
+            </div>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#about" class="btn-custom btn-custom-secondary" title="Read details about our construction process">
+                Learn More
+              </a>
+              <a href="#gallery" class="btn-custom btn-custom-primary" title="Browse our architectural projects">
+                View Work
+              </a>
+            </div>
+          </div>
+          
+          <!-- Form Column -->
+          <div class="col-lg-6">
+            <div class="enquiry-card reveal-item">
+              <h3 class="h4 mb-2 text-dark font-display">Schedule a Consultation</h3>
+              <p class="text-muted small mb-4">Provide details about your project to unlock a free structural cost estimate.</p>
+              
+              <form id="heroEnquiryForm" novalidate>
+                <div class="mb-3">
+                  <label for="enquiryName" class="form-label form-label-custom">Full Name</label>
+                  <input type="text" class="form-control form-control-custom" id="enquiryName" placeholder="e.g. John Doe" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label for="enquiryEmail" class="form-label form-label-custom">Email Address</label>
+                    <input type="email" class="form-control form-control-custom" id="enquiryEmail" placeholder="e.g. john@example.com" required>
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="enquiryPhone" class="form-label form-label-custom">Phone Number</label>
+                    <input type="tel" class="form-control form-control-custom" id="enquiryPhone" placeholder="e.g. +1 555-0199" required>
+                    <div class="invalid-feedback">Please enter your phone number.</div>
+                  </div>
+                </div>
+                
+                <div class="mb-3">
+                  <label for="enquiryService" class="form-label form-label-custom">Project Type</label>
+                  <select class="form-select form-control-custom" id="enquiryService" required>
+                    <option value="" disabled selected>Select project type...</option>
+                    <option value="residential">Residential Renovation/Build</option>
+                    <option value="commercial">Commercial Construction</option>
+                    <option value="interior">Interior Architectural Design</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service option.</div>
+                </div>
+                
+                <div class="mb-4">
+                  <label for="enquiryMessage" class="form-label form-label-custom">Brief Description</label>
+                  <textarea class="form-control form-control-custom" id="enquiryMessage" rows="3" placeholder="Tell us about your timeline, ideas, or budget..." required></textarea>
+                  <div class="invalid-feedback">Please describe your project briefly.</div>
+                </div>
+                
+                <button type="submit" class="btn-custom btn-custom-primary w-100 justify-content-center" title="Submit your project details to our consultants">
+                  Submit Enquiry <i class="bi bi-chevron-right"></i>
+                </button>
+              </form>
+              <div id="formFeedback" style="display: none;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         3. ABOUT SECTION (Split structure, stats integration)
+         ========================================================================== -->
+    <section id="about" class="bg-light-custom">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <!-- Image layout -->
+          <div class="col-lg-6 order-2 order-lg-1 reveal-item">
+            <div class="about-image-wrapper">
+              <!-- Using premium, descriptive-seed unsplash photos -->
+              <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=700&h=800&q=80" alt="Apex Architecture Modern Design Studio Office" class="about-img" loading="lazy" width="700" height="800" title="Apex Design and Build design studio workspace">
+              <div class="about-stat-card">
+                <span class="num">12+</span>
+                <span class="label">Years Active</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Copy Content layout -->
+          <div class="col-lg-6 order-1 order-lg-2 reveal-item">
+            <div class="section-header mb-4">
+              <span class="sub-title">Who We Are</span>
+              <h2>Building Sustainable, Award-Winning Masterpieces</h2>
+            </div>
+            <p class="lead mb-4 text-dark font-body fw-500">
+              We blend state-of-the-art computational design with meticulous master craftsmanship.
+            </p>
+            <p class="mb-4">
+              For over a decade, Apex Design & Build has pioneered a streamlined approach to building. By combining architects, structural engineers, and site developers under one roof, we eliminate miscommunication, speed up deliveries, and lock in exact cost estimates.
+            </p>
+            
+            <div class="row g-4 mb-4">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="bg-primary bg-opacity-10 p-2 rounded">
+                    <i class="bi bi-shield-check text-primary fs-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-1">Fully Certified</h4>
+                    <p class="small mb-0">Completely bonded, licensed, and carbon-certified builders.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-start gap-3">
+                  <div class="bg-primary bg-opacity-10 p-2 rounded">
+                    <i class="bi bi-award text-primary fs-4"></i>
+                  </div>
+                  <div>
+                    <h4 class="h6 mb-1">Stellar Reputation</h4>
+                    <p class="small mb-0">Ranked #1 architectural building solution in the state.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="#hero" class="btn-custom btn-custom-primary" title="Schedule a consultation with our custom design team">
+              Book Appointment <i class="bi bi-calendar3"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. SERVICES SECTION (Premium Grid of Services)
+         ========================================================================== -->
+    <section id="services">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center mx-auto reveal-item" style="max-width: 650px;">
+          <span class="sub-title">Services</span>
+          <h2>Our Architectural & Construction Expertise</h2>
+          <p class="desc mx-auto">Discover how our end-to-end design, build, and spatial consulting services turn concepts into structures.</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Service Item 1 -->
+          <div class="col-md-4 reveal-item">
+            <div class="service-card">
+              <div class="service-img-wrapper">
+                <img src="assets/images/service-drafting.png" alt="Modern architectural drafting layout with blueprints and tools" class="service-img" loading="lazy" width="600" height="375" title="Custom architectural blueprint layouts and drafting instruments">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-vector-pen"></i>
+                </div>
+                <h3 class="h5 font-display text-dark">Architectural Drafting</h3>
+                <p class="text-muted">
+                  Custom structural blueprints, schematics, and detailed 3D visual mockups tailored to pass state building code approvals.
+                </p>
+                <a href="#hero" class="service-link mt-auto" title="Enquire about our customized architectural drafting services">
+                  Enquire Now <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Item 2 -->
+          <div class="col-md-4 reveal-item">
+            <div class="service-card">
+              <div class="service-img-wrapper">
+                <img src="assets/images/service-construction.png" alt="Raw concrete structural framework under construction" class="service-img" loading="lazy" width="600" height="375" title="On-site concrete structural frameworks and steel construction">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-building"></i>
+                </div>
+                <h3 class="h5 font-display text-dark">Construction Management</h3>
+                <p class="text-muted">
+                  Meticulous on-site development scheduling, structural material sourcing, subcontractor coordination, and strict quality control checks.
+                </p>
+                <a href="#hero" class="service-link mt-auto" title="Enquire about our construction management services">
+                  Enquire Now <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Item 3 -->
+          <div class="col-md-4 reveal-item">
+            <div class="service-card">
+              <div class="service-img-wrapper">
+                <img src="assets/images/service-interiors.png" alt="Luxury modern interior residential space styling" class="service-img" loading="lazy" width="600" height="375" title="Modern luxury minimalist interior architectural design layouts">
+              </div>
+              <div class="service-card-body">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-palette"></i>
+                </div>
+                <h3 class="h5 font-display text-dark">Interior Architectural Design</h3>
+                <p class="text-muted">
+                  Custom spatial configurations, premium finish specs, lighting design, kitchen layout optimization, and built-in joinery systems.
+                </p>
+                <a href="#hero" class="service-link mt-auto" title="Enquire about our interior architectural design services">
+                  Enquire Now <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. GALLERY - FILTERABLE GRID (Modular & dynamic categorisation)
+         ========================================================================== -->
+    <section id="gallery">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center mx-auto reveal-item" style="max-width: 650px;">
+          <span class="sub-title">Gallery</span>
+          <h2>Selected Commissions</h2>
+          <p class="desc mx-auto">Browse through our completed architectural builds and modern interior spaces.</p>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="gallery-filters reveal-item">
+          <button class="gallery-filter-btn active" data-filter="all">All Projects</button>
+          <button class="gallery-filter-btn" data-filter="residential">Residential</button>
+          <button class="gallery-filter-btn" data-filter="commercial">Commercial</button>
+          <button class="gallery-filter-btn" data-filter="interiors">Interiors</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+          <!-- Item 1 -->
+          <div class="gallery-item reveal-item" data-category="residential">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&h=450&q=80" alt="Modern Minimalist Residential Villa Build" loading="lazy" width="600" height="450" title="The Glass Villa - Modern Minimalist Residential Design">
+              <div class="gallery-overlay">
+                <span>Residential</span>
+                <h4>The Glass Villa</h4>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Item 2 -->
+          <div class="gallery-item reveal-item" data-category="commercial">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&h=450&q=80" alt="Corporate Glass Office Tower Infrastructure" loading="lazy" width="600" height="450" title="Helix Plaza Offices - Modern Glass Commercial Design">
+              <div class="gallery-overlay">
+                <span>Commercial</span>
+                <h4>Helix Plaza Offices</h4>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Item 3 -->
+          <div class="gallery-item reveal-item" data-category="interiors">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&h=450&q=80" alt="Scandinavian Luxury Living Room Design" loading="lazy" width="600" height="450" title="Oakwood Lounge - Scandinavian Living Room Design">
+              <div class="gallery-overlay">
+                <span>Interiors</span>
+                <h4>Oakwood Lounge</h4>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Item 4 -->
+          <div class="gallery-item reveal-item" data-category="residential">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&h=450&q=80" alt="Modernist Concrete Architectural Residence" loading="lazy" width="600" height="450" title="Monolith House - Contemporary Concrete Architecture">
+              <div class="gallery-overlay">
+                <span>Residential</span>
+                <h4>Monolith House</h4>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Item 5 -->
+          <div class="gallery-item reveal-item" data-category="interiors">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&h=450&q=80" alt="Modern Kitchen Interior Cabinetry Design" loading="lazy" width="600" height="450" title="Urban Kitchen Suite - Custom Interior Design">
+              <div class="gallery-overlay">
+                <span>Interiors</span>
+                <h4>Urban Kitchen Suite</h4>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Item 6 -->
+          <div class="gallery-item reveal-item" data-category="commercial">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&h=450&q=80" alt="Minimalist Shared Workspace Lobby Layout" loading="lazy" width="600" height="450" title="Nexus Hub Coworking - Modern Commercial Workspace Layout">
+              <div class="gallery-overlay">
+                <span>Commercial</span>
+                <h4>Nexus Hub Coworking</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. FAQ SECTION (Accordion with smooth JS controls)
+         ========================================================================== -->
+    <section id="faq" class="bg-light-custom">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Accordion Header -->
+          <div class="col-lg-5 reveal-item">
+            <div class="section-header">
+              <span class="sub-title">FAQ</span>
+              <h2>Common Inquiries About Our Methodology</h2>
+              <p class="desc">Clear explanations on architectural timelines, pricing structures, and licensing guarantees.</p>
+            </div>
+            <div class="bg-white p-4 rounded-3 border mt-4">
+              <h4 class="h5 mb-2 font-display text-dark">Have an unlisted question?</h4>
+              <p class="small text-muted mb-3">Our customer support division remains available for immediate callbacks.</p>
+              <a href="tel:+15551234567" class="btn-custom btn-custom-secondary btn-sm" title="Call our structural project support team">
+                <i class="bi bi-telephone me-1"></i> Call Support
+              </a>
+            </div>
+          </div>
+          
+          <!-- Accordion Content -->
+          <div class="col-lg-7 reveal-item">
+            <div class="accordion-custom">
+              <!-- Item 1 -->
+              <div class="accordion-item-custom">
+                <button class="accordion-header-custom" aria-expanded="false">
+                  How long does an initial design phase require?
+                  <i class="bi bi-chevron-down accordion-icon-custom"></i>
+                </button>
+                <div class="accordion-content-custom">
+                  <div class="accordion-body-custom">
+                    Typically, structural drafting and schematic plans take between 4 to 8 weeks depending on the complexity of the landscape footprint and zoning requirements.
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="accordion-item-custom">
+                <button class="accordion-header-custom" aria-expanded="false">
+                  Do you secure municipal building approvals?
+                  <i class="bi bi-chevron-down accordion-icon-custom"></i>
+                </button>
+                <div class="accordion-content-custom">
+                  <div class="accordion-body-custom">
+                    Yes. We handle the entire bureaucratic process—including environmental impact studies, heritage zoning certificates, and standard civil building permits.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="accordion-item-custom">
+                <button class="accordion-header-custom" aria-expanded="false">
+                  Are structural budgets fixed once signed?
+                  <i class="bi bi-chevron-down accordion-icon-custom"></i>
+                </button>
+                <div class="accordion-content-custom">
+                  <div class="accordion-body-custom">
+                    Absolutely. We utilize guaranteed maximum pricing (GMP) contracts. Any design updates requested after signature are structured separately via transparent change orders.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="accordion-item-custom">
+                <button class="accordion-header-custom" aria-expanded="false">
+                  What construction warranty is provided?
+                  <i class="bi bi-chevron-down accordion-icon-custom"></i>
+                </button>
+                <div class="accordion-content-custom">
+                  <div class="accordion-body-custom">
+                    All core structures carry a standard 10-year structural integrity warranty, backed by a comprehensive 2-year general workmanship insurance coverage.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. TESTIMONIALS SECTION (Structured Grid reviews)
+         ========================================================================== -->
+    <section id="testimonials">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center mx-auto reveal-item" style="max-width: 650px;">
+          <span class="sub-title">Reviews</span>
+          <h2>Trusted by Homeowners & Developers</h2>
+          <p class="desc mx-auto">Discover how our architectural design & construction processes ensure a stress-free transition.</p>
+        </div>
+
+        <!-- Testimonials Carousel Slider -->
+        <div id="testimonialsCarousel" class="carousel slide testimonials-carousel-wrapper reveal-item" data-bs-ride="carousel" data-bs-interval="6000">
+          
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="testimonial-card">
+                <div>
+                  <div class="testimonial-stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="testimonial-quote">
+                    "Working with Apex was absolute perfection. They completed our custom residential home 2 weeks ahead of schedule, with zero hidden charges. Highly recommend their transparent structural workflows."
+                  </p>
+                </div>
+                <div class="testimonial-user">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80" alt="Client Reviewer Sarah Jenkins" class="testimonial-avatar" loading="lazy" width="50" height="50" title="Sarah Jenkins, residential villa client">
+                  <div class="testimonial-info">
+                    <h5 class="h6 text-dark font-display mb-0">Sarah Jenkins</h5>
+                    <span>Residential Client</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <div>
+                  <div class="testimonial-stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="testimonial-quote">
+                    "Their unified architect-build service model streamlined our corporate office remodel. No disputes between designer and contractor. Everything was resolved internally within their team."
+                  </p>
+                </div>
+                <div class="testimonial-user">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80" alt="Client Reviewer Marcus Chen" class="testimonial-avatar" loading="lazy" width="50" height="50" title="Marcus Chen, corporate manager client">
+                  <div class="testimonial-info">
+                    <h5 class="h6 text-dark font-display mb-0">Marcus Chen</h5>
+                    <span>Operations Manager</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <div>
+                  <div class="testimonial-stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                  </div>
+                  <p class="testimonial-quote">
+                    "The sustainability focus was our main factor. Apex integrated solar frameworks, geothermal systems, and eco-certified timbers into an incredibly stunning, modern minimalist villa."
+                  </p>
+                </div>
+                <div class="testimonial-user">
+                  <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100&h=100&q=80" alt="Client Reviewer Elena Rostova" class="testimonial-avatar" loading="lazy" width="50" height="50" title="Elena Rostova, independent developer client">
+                  <div class="testimonial-info">
+                    <h5 class="h6 text-dark font-display mb-0">Elena Rostova</h5>
+                    <span>Independent Developer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Indicators (Dots) -->
+          <div class="carousel-indicators-custom">
+            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+
+          <!-- Desktop Navigation Arrow Buttons -->
+          <button class="carousel-control-custom prev d-none d-sm-inline-flex" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" aria-label="Previous Slide">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button class="carousel-control-custom next d-none d-sm-inline-flex" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next" aria-label="Next Slide">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+
+          <!-- Mobile Navigation Arrow Buttons -->
+          <div class="carousel-controls-mobile d-flex d-sm-none">
+            <button class="carousel-control-custom" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev" aria-label="Previous Slide">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <button class="carousel-control-custom" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next" aria-label="Next Slide">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       8. FOOTER (Multi-column with rich layout links & details)
+       ========================================================================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand Description -->
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-logo" href="#hero" title="Apex Design & Build homepage footer link">
+            <i class="bi bi-box-seam-fill text-primary me-2"></i>APEX
+          </a>
+          <p class="footer-desc">
+            Apex Design & Build delivers premium sustainable structural planning, custom home building, and commercial renovation solutions.
+          </p>
+          <div class="footer-socials">
+            <a href="https://facebook.com/apexdesign" class="footer-social-link" aria-label="Facebook" title="Visit Apex Design & Build on Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com/apexdesign" class="footer-social-link" aria-label="Instagram" title="Visit Apex Design & Build on Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://linkedin.com/company/apexdesign" class="footer-social-link" aria-label="LinkedIn" title="Visit Apex Design & Build on LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link" title="Go to Home section">Home</a></li>
+            <li><a href="#about" class="footer-link" title="Learn about our architectural firm">About Us</a></li>
+            <li><a href="#services" class="footer-link" title="View our design and building services">Services</a></li>
+            <li><a href="#gallery" class="footer-link" title="Browse our completed project designs">Gallery</a></li>
+            <li><a href="#faq" class="footer-link" title="Read Frequently Asked Questions">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Niche -->
+        <div class="col-lg-2 col-md-6">
+          <h4 class="footer-col-title">Core Services</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link" title="Learn about our custom home construction">Residential Builds</a></li>
+            <li><a href="#hero" class="footer-link" title="Learn about our corporate workplace builds">Commercial Design</a></li>
+            <li><a href="#hero" class="footer-link" title="Learn about our custom spatial design services">Interior Remodeling</a></li>
+            <li><a href="#hero" class="footer-link" title="Learn about our sustainable engineering services">Green Architecture</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Column -->
+        <div class="col-lg-4 col-md-6">
+          <h4 class="footer-col-title">Contact Info</h4>
+          <p class="small text-dim mb-4">Have questions or want to discuss a new build? Reach out to our offices directly.</p>
+          
+          <ul class="footer-contact-info">
+            <li class="footer-contact-item">
+              <i class="bi bi-geo-alt-fill text-primary"></i>
+              <span>123 Creative Plaza, San Francisco, CA</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-telephone-fill text-primary"></i>
+              <a href="tel:+15551234567" class="footer-link" title="Call Apex Design and Build phone line">+1 (555) 123-4567</a>
+            </li>
+            <li class="footer-contact-item">
+              <i class="bi bi-envelope-fill text-primary"></i>
+              <a href="mailto:info@example-apexdesign.com" class="footer-link" title="Send email to Apex Design and Build">info@example-apexdesign.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Copyright info -->
+      <div class="row footer-bottom">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <span>&copy; 2026 Apex Design & Build. All Rights Reserved.</span>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <span class="small text-dim">Developed by <a href="#" class="footer-link fw-semibold" title="Developed by SBBS" target="_blank" rel="noopener">SBBS</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions (Scroll Top, Direct Call, WhatsApp) -->
+  <div class="floating-actions">
+    <!-- WhatsApp Chat -->
+    <a href="https://wa.me/15551234567" class="btn-floating btn-floating-whatsapp" target="_blank" rel="noopener" title="Chat with us on WhatsApp" aria-label="Chat with us on WhatsApp" data-tooltip="WhatsApp Chat">
+      <i class="bi bi-whatsapp"></i>
+    </a>
+    <!-- Phone Call -->
+    <a href="tel:+15551234567" class="btn-floating btn-floating-call" title="Call our office directly" aria-label="Call our office directly" data-tooltip="Call Office">
+      <i class="bi bi-telephone-fill"></i>
+    </a>
+    <!-- Scroll-to-Top -->
+    <button id="btnScrollTop" class="btn-floating btn-floating-scroll" title="Scroll back to top" aria-label="Scroll back to top" data-tooltip="Scroll to Top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       SCRIPTS
+       ========================================================================== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous" defer></script>
+  <!-- Custom JS Operations -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
